@@ -5,3 +5,7 @@ Our general goal in COMS W2132 is to introduce you to the elementary software de
 To develop the project, we will follow the steps outlined in the following diagram:
 
 [[images/project-workflow.png]]
+
+In the first step, you create a new (empty) GitHub repository for your project. You can choose to make the repository public or private. If you choose a private repository, make sure to invite the instructor and the TAs to it so we can access it. 
+
+you write up a short project description in the form of a README.md file in a new (empty) GitHub repository for your project. 
