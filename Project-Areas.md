@@ -1,5 +1,3 @@
-# Potential Project Areas
-
   * **Computational linguistics**
     * Natural language processing, understand or respond to text (Llama, GPT)
   * **Computational biology**
@@ -17,7 +15,7 @@
   * **Internet and networking**
       * Internet services
       * Websites
-      * APIs and internet services
+      * APIs and Internet services
       * Network analysis
   * **Data and databases**
     * Analyze and explore public datasets
