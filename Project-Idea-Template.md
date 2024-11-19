@@ -1,15 +1,15 @@
-_This is a template for new project ideas. To create a new project idea, create a new Markdown file for it in the "projects" folder. When editing the file, please add all relevant sections from this template._
+_This is a template for new project ideas. To create a new project idea, create a new Markdown file in the "projects" folder. When editing the file, please add all relevant sections from this template._
 
-_The part delimited with two horizontal lines at the beginning of the template is a metadata section in the YAML format. The metadata will be used to generate automatic lists of projects classified by their type or domain (area)._
+_The part delimited with two horizontal lines at the beginning of the template is a metadata section in the YAML format. The metadata will automatically list projects classified by their type or domain (area)._
 
-* [Project areas](Project-Areas.md)
-* [Program types](Program-Types.md)
+* [Project areas](Project-Areas)
+* [Program types](Program-Types)
 
 # &lt;Project Title&gt;
 
 # Abstract
 
-Briefly (up to 150 words) describe the project idea in this section. This section is similar to a paper abstract. Like a paper abstract, it may be taken out of the page and used elsewhere, e.g., in automatically-generated indexes.
+Briefly (up to 150 words) describe the project idea in this section. This section is similar to a paper abstract. Like a paper abstract, it may be removed from the page and used elsewhere, e.g., in automatically generated indexes.
 
 # Description
 
