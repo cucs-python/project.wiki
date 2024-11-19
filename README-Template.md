@@ -1,5 +1,7 @@
 # COMS E2132 Project
 
+(The text highlighted in italics is meant to be replaced with your text.)
+
 ## Author
 *Your name and email goes here.*
 
