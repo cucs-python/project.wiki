@@ -1,6 +1,6 @@
 ---
 Author: John Doe
-Application Area: application_area
+Application Area: application\_area
 Program Type: program_type
 Max People: 1
 Available: yes/no
