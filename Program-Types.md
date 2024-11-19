@@ -1,5 +1,3 @@
-# Possible Program Types
-
 * **Command line tool**
     * One-off program
     * System service or daemon
