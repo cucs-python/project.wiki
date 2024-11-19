@@ -7,7 +7,11 @@ Available:        yes/no
 Difficulty:       1-5
 ```
 
-_This is a template for new project ideas. To create a new project idea, create a new Markdown file in the "projects" folder. When editing the file, please add all relevant sections from this template._
+This is a template for new project ideas. Follow these steps to create a new project idea:
+  1. create a new wiki page in the "projects" folder (the name of the wiki must start with "projects/")
+
+
+To create a new project idea, create a new Markdown file in the "projects" folder. When editing the file, please add all relevant sections from this template._
 
 _The code block at the beginning of the template is a metadata section. The metadata will be used to classify projects by their type or domain (area)._
 
