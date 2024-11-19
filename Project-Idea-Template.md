@@ -11,7 +11,7 @@ _This is a template for new project ideas. To create a new project idea, create 
 
 _The code block at the beginning of the template is a metadata section. The metadata will be used to classify projects by their type or domain (area)._
 
-* [Project areas](Project-Areas)
+* [Application areas](Application-Areas)
 * [Program types](Program-Types)
 
 # &lt;Project Title&gt;
