@@ -3,6 +3,6 @@ A significant component of COMS E2123 (COMS W3132) is developing an individual P
 * **Introduction**
   * [Project workflow on GitHub](Project-Workflow)
   * [How to pick a project](Choosing-a-Project)
-    * [Potential project areas](Project-Areas)
+    * [Potential application areas](Application-Areas)
     * [Possible program types](Program-Types)
   * [README.md template for your GitHub project repository](README-Template.md)
