@@ -1,12 +1,3 @@
----
-Author: John Doe
-Application Area: application\_area
-Program Type: program_type
-Max People: 1
-Available: yes/no
-Difficulty: 1-5
----
-
 _This is a template for new project ideas. To create a new project idea, create a new Markdown file for it in the "projects" folder. When editing the file, please add all relevant sections from this template._
 
 _The part delimited with two horizontal lines at the beginning of the template is a metadata section in the YAML format. The metadata will be used to generate automatic lists of projects classified by their type or domain (area)._
